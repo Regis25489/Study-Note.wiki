@@ -3,6 +3,7 @@
 * [Android](https://github.com/Regis25489/Study-Note/wiki/Android)
 * [Java](https://github.com/Regis25489/Study-Note/wiki/Java)
 * [OC](https://github.com/Regis25489/Study-Note/wiki/OC)
+* [JS](https://github.com/Regis25489/Study-Note/wiki/Res/JS)
 
 ## 工具语言
 * [Json](https://github.com/Regis25489/Study-Note/wiki/Json)
